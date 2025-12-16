@@ -25,10 +25,12 @@ Voici la liste des composants nécessaire au projet :
 | Carte microcontrôleur | [Arduino UNO R4 Mini WiFi](https://docs.arduino.cc/resources/datasheets/ABX00087-datasheet.pdf) | Cerveau du système : acquisition du rythme cardiaque, gestion du bouton, des LEDs, du haut-parleur et communication WiFi/MQTT |
 | Capteur de pulsations | [KY-039 HS](https://joy-it.net/files/files/Produkte/SEN-KY039HS/SEN-KY039HS-Manual-21-05-19.pdf) | Mesure du rythme cardiaque par détection optique (capteur infrarouge) |
 | Bouton poussoir | [fonctionnement du bouton](https://arduino.blaisepascal.fr/le-bouton-poussoir/) | Démarrage et arrêt de la prise de mesure du pouls |
-| LEDs | LED + résistance (≈220 Ω) | Indication visuelle lors de la détection d’un battement cardiaque |
-| Haut-parleur / Buzzer | [GT520](https://www.gotronic.fr/pj2-38027-gt0520-3116.pdf) | Restitution sonore : battements cardiaques et lecture de mélodies 
+| LEDs | [LED + résistance (≈220 Ω)](https://arduino.blaisepascal.fr/cabler-une-led/)| Indication visuelle lors de la détection d’un battement cardiaque |
+| Haut-parleur / Buzzer | [GT520](https://www.gotronic.fr/pj2-38027-gt0520-3116.pdf) | Restitution sonore : battements cardiaques et lecture de mélodies |
 | Broker MQTT | Broadcast (via Internet) | Transmission des données de rythme cardiaque vers Node-RED |
-| Câbles | [Grove / Dupont](url) | Connexion des composants à la carte Arduino |
+| Câbles | [Grove / Dupont](https://makeradvisor.com/tools/jumper-wires-kit-120-pieces/) | Connexion des composants à la carte Arduino |
 | Breadboard | — | Prototypage et montage sans soudure |
 | Alimentation | USB / 5V | Alimentation de la carte Arduino et des composants |
+
+ |
 
