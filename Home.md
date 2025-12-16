@@ -3,7 +3,7 @@
 Ce projet repose sur un module basé sur Arduino/ESP32 capable de mesurer le rythme cardiaque en temps réel à l’aide d’un capteur de pulsations. Les données collectées sont transmises via le protocole MQTT vers un broker distant, permettant leur exploitation dans Node-RED et son dashboard web pour le suivi en temps réel.
 
 Le système intègre également un bouton physique pour lancer ou arrêter la prise de mesure, ainsi qu’un buzzer et des LEDs pour fournir un retour immédiat à l’utilisateur. En fonction de la fréquence cardiaque moyenne reçue, le module déclenche automatiquement des mélodies emblématiques (thèmes de Star Wars ou Zelda), offrant une interaction ludique et immersive.
-![20251120_094508](https://github.com/user-attachments/assets/2c24238b-adab-43ac-8f9b-c086d047f8ca)
+(j'ai pas d'images propre ou on vois tous les composants ... faut en mettre une ici)
 
 ## Diagramme du projet
 (à faire)
@@ -25,14 +25,14 @@ Voici la liste des composants nécessaire au projet :
 | Carte microcontrôleur | [Arduino UNO R4 Mini WiFi](https://docs.arduino.cc/resources/datasheets/ABX00087-datasheet.pdf) | Cerveau du système : acquisition du rythme cardiaque, gestion du bouton, des LEDs, du haut-parleur et communication WiFi/MQTT |
 | Capteur de pulsations | [KY-039 HS](https://joy-it.net/files/files/Produkte/SEN-KY039HS/SEN-KY039HS-Manual-21-05-19.pdf) | Mesure du rythme cardiaque par détection optique (capteur infrarouge) |
 | Bouton poussoir | [fonctionnement du bouton](https://arduino.blaisepascal.fr/le-bouton-poussoir/) | Démarrage et arrêt de la prise de mesure du pouls |
-| LEDs | [LED + résistance (≈220 Ω)](https://arduino.blaisepascal.fr/cabler-une-led/)| Indication visuelle lors de la détection d’un battement cardiaque |
+| LEDs | [LED + résistance (≈380 Ω)](https://arduino.blaisepascal.fr/cabler-une-led/)| Indication visuelle lors de la détection d’un battement cardiaque |
 | Haut-parleur / Buzzer | [GT520](https://www.gotronic.fr/pj2-38027-gt0520-3116.pdf) | Restitution sonore : battements cardiaques et lecture de mélodies |
 | Broker MQTT | Broadcast (via Internet) | Transmission des données de rythme cardiaque vers Node-RED |
 | Câbles | [Grove / Dupont](https://makeradvisor.com/tools/jumper-wires-kit-120-pieces/) | Connexion des composants à la carte Arduino |
 | Breadboard | — | Prototypage et montage sans soudure |
 | Alimentation | USB / 5V | Alimentation de la carte Arduino et des composants |
 
-Schéma et Câblage
+## Tableaux des connexions et câblages
 
 | Composant | Broche du composant | Broche Arduino | Remarque |
 |---------|---------------------|---------------|----------|
@@ -40,10 +40,14 @@ Schéma et Câblage
 | Capteur de pulsations KY-039 HS | GND | GND | Masse commune |
 | Capteur de pulsations KY-039 HS | Signal (OUT) | A0 | Lecture analogique du pouls |
 | LED | Anode (+) | D13 | LED s’allume à chaque battement |
-| LED | Cathode (–) | GND (via résistance ~220 Ω) | Résistance de protection |
+| LED | Cathode (–) | GND (via résistance ~380 Ω) | Résistance de protection |
 | Bouton poussoir | Borne 1 | D10 | Détection appui bouton |
 | Bouton poussoir | Borne 2 | GND | Utilisation de INPUT_PULLUP |
 | Haut-parleur / Buzzer GT520 | VCC | D7 | Sortie sonore (tone) |
 | Haut-parleur / Buzzer GT520 | GND | GND | Masse |
 | Breadboard | Rail + | 5V | Distribution alimentation |
 | Breadboard | Rail – | GND | Masse commune |
+
+## Schéma électrique
+
+
