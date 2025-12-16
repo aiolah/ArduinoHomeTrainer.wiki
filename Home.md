@@ -10,7 +10,7 @@ Le système intègre également un bouton physique pour lancer ou arrêter la pr
 
 ## Prérequis
 * Vous devez être familiarisé avec ESP32 / Arduino – notamment la programmation de base et la configuration des broches à l’aide des fiches techniques des composants.
-* Vous devez avoir une carte ESP32 correctement configurée dans l’IDE Arduino ou l'IDE VisualStudioCode et être capable de téléverser un programme via USB.
+* Vous devez avoir une carte ESP32 correctement configurée dans l’IDE Arduino ou l'IDE VisualStudioCode (via PlatformIO) et être capable de compiler et téléverser le firmware.
 * Vous devez disposer d’un réseau WiFi fonctionnel pour connecter l’ESP32 à Internet.
 * Vous devez savoir utiliser des composants électroniques de base : capteur de pulsations KY039HS, bouton poussoir, LEDs (avec la résistance adéquate) et le haut-parleur GT520.
 * Vous devez comprendre ce qu’est le protocole MQTT et le fonctionnement du modèle publication/abonnement.
@@ -32,5 +32,18 @@ Voici la liste des composants nécessaire au projet :
 | Breadboard | — | Prototypage et montage sans soudure |
 | Alimentation | USB / 5V | Alimentation de la carte Arduino et des composants |
 
- |
+Schéma et Câblage
 
+| Composant | Broche du composant | Broche Arduino | Remarque |
+|---------|---------------------|---------------|----------|
+| Capteur de pulsations KY-039 HS | VCC | 5V | Alimentation du capteur |
+| Capteur de pulsations KY-039 HS | GND | GND | Masse commune |
+| Capteur de pulsations KY-039 HS | Signal (OUT) | A0 | Lecture analogique du pouls |
+| LED | Anode (+) | D13 | LED s’allume à chaque battement |
+| LED | Cathode (–) | GND (via résistance ~220 Ω) | Résistance de protection |
+| Bouton poussoir | Borne 1 | D10 | Détection appui bouton |
+| Bouton poussoir | Borne 2 | GND | Utilisation de INPUT_PULLUP |
+| Haut-parleur / Buzzer GT520 | VCC | D7 | Sortie sonore (tone) |
+| Haut-parleur / Buzzer GT520 | GND | GND | Masse |
+| Breadboard | Rail + | 5V | Distribution alimentation |
+| Breadboard | Rail – | GND | Masse commune |
