@@ -3,6 +3,7 @@
 Ce projet repose sur un module basé sur Arduino/ESP32 capable de mesurer le rythme cardiaque en temps réel à l’aide d’un capteur de pulsations. Les données collectées sont transmises via le protocole MQTT vers un broker distant, permettant leur exploitation dans Node-RED et son dashboard web pour le suivi en temps réel.
 
 Le système intègre également un bouton physique pour lancer ou arrêter la prise de mesure, ainsi qu’un buzzer et des LEDs pour fournir un retour immédiat à l’utilisateur. En fonction de la fréquence cardiaque moyenne reçue, le module déclenche automatiquement des mélodies emblématiques (thèmes de Star Wars ou Zelda), offrant une interaction ludique et immersive.
+![Image Wiki](https://github.com/user-attachments/assets/ba789399-b31e-45d5-aa16-1c6e52eae373)
 <img width="825" height="793" alt="image" src="https://github.com/user-attachments/assets/a298ac7f-d206-4321-b0b3-11f699f30573" />
 
 
