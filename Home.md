@@ -56,3 +56,6 @@ Voici la liste des composants nécessaire au projet :
 
 <img width="606" height="822" alt="Capture d'écran 2025-12-16 223401" src="https://github.com/user-attachments/assets/2a667744-c473-40f8-b6be-4d5f11464c07" />
 
+## Flow Node-Red
+
+<img width="1116" height="812" alt="Interface_Node-Red" src="https://github.com/user-attachments/assets/32b85df3-0a53-4687-a3e2-49ad53fda1aa" />
