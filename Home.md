@@ -8,16 +8,16 @@ Le système intègre également un bouton physique pour lancer ou arrêter la pr
 
 ## Diagramme du projet
 ### Topic Bouton
-<img width="1305" height="289" alt="Bouton" src="https://github.com/user-attachments/assets/1fe93dbe-aa26-4654-940b-1c8a3e4f2f54" />
+<img width="1228" height="220" alt="bouton" src="https://github.com/user-attachments/assets/63add383-ac7f-441d-a459-718294e59180" />
 
 ### Topic Cœur
-<img width="1292" height="576" alt="Coeur" src="https://github.com/user-attachments/assets/3d68614d-9c99-4d7c-b677-c79a9f09a62b" />
+<img width="1163" height="505" alt="Coeur" src="https://github.com/user-attachments/assets/210ece80-05c9-4b1c-af22-2a3ff08bd5f6" />
 
 ### Topic AverageBPM
-<img width="1130" height="319" alt="AverageBPM" src="https://github.com/user-attachments/assets/66b48b7d-f5a3-4ceb-980e-64793663a604" />
+<img width="998" height="249" alt="AverageBPM" src="https://github.com/user-attachments/assets/7dde2254-c36d-4670-a53b-9e186e03eb2b" />
 
 ### Topic StopMeasure
-<img width="1322" height="385" alt="StopMeasure" src="https://github.com/user-attachments/assets/098f00a8-8046-4c41-b28d-2a3f7e4c4b9d" />
+<img width="1355" height="398" alt="StopMeasure" src="https://github.com/user-attachments/assets/19cc72c8-291c-4724-91c1-4c464e1c45d0" />
 
 ## Prérequis
 * Vous devez être familiarisé avec ESP32 / Arduino – notamment la programmation de base et la configuration des broches à l’aide des fiches techniques des composants.
@@ -106,4 +106,4 @@ if(measureStarted)
 }
 ```
 
-Ce code situé dans la fonction `loop()` permet de récupérer le pouls détecté par le capteur. Si le pouls se situe dans l'intervalle ]30;50[, la LED s'allume et le buzzer joue un son (BEEP !). On publie ensuite le pouls sur le topic `homeTrainerCastres/Group2-A/Coeur` pour que Node-Red affiche la valeur sur la jauge et le graphique. Node-Red stocke également la valeur reçue pour calculer la moyenne du BPM./Coeur` pour que Node-Red affiche la valeur sur la jauge et le graphique. Node-Red stocke également la valeur reçue pour calculer la moyenne du BPM.
+Ce code situé dans la fonction `loop()` permet de récupérer le pouls détecté par le capteur. Si le pouls se situe dans l'intervalle ]30;50[, la LED s'allume et le buzzer joue un son (BEEP !). On publie ensuite le pouls sur le topic `homeTrainerCastres/Group2-A/Coeur` pour que Node-Red affiche la valeur sur la jauge et le graphique. Node-Red stocke également la valeur reçue pour calculer la moyenne du BPM./Coeur` pour que Node-Red affiche la valeur sur la jauge et le graphique. Node-Red stocke également la valeur reçue pour calculer la moyenne du BPM.topic `homeTrainerCastres/Group2-A/Coeur` pour que Node-Red affiche la valeur sur la jauge et le graphique. Node-Red stocke également la valeur reçue pour calculer la moyenne du BPM./Coeur` pour que Node-Red affiche la valeur sur la jauge et le graphique. Node-Red stocke également la valeur reçue pour calculer la moyenne du BPM.
