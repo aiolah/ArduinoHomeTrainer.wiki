@@ -59,3 +59,41 @@ Voici la liste des composants nécessaire au projet :
 ## Flow Node-Red
 
 <img width="1116" height="812" alt="Interface_Node-Red" src="https://github.com/user-attachments/assets/32b85df3-0a53-4687-a3e2-49ad53fda1aa" />
+
+## Explications du code
+
+```c#
+// Heartbeat detection
+if(measureStarted)
+{
+  if(heartbeatDetected(analogPin, delayMsec))
+  {
+    heartRateBPM = 60000 / beatMsec;
+
+    if(heartRateBPM > 30 && heartRateBPM < 150)
+    {
+      // Light the LED when a heartbeat is detected
+      digitalWrite(ledPin, HIGH);
+      // Play a sound when a hearbeat is detected
+      tone(buzzerPin, H7, 5);
+
+      String msgCoeur = String(heartRateBPM);
+      mqtt_client.publish(mqtt_topic5, msgCoeur.c_str());
+
+      Serial.print("Puls erkannt: ");
+      Serial.println(heartRateBPM);
+    }
+
+    beatMsec = 0;
+  }
+  else
+  {
+    digitalWrite(ledPin, LOW);
+  }
+
+  delay(delayMsec);
+  beatMsec += delayMsec;
+}
+```
+
+Ce code situé dans la fonction `loop()` permet de récupérer le pouls détecté par le capteur. Si le pouls se situe dans l'intervalle ]30;50[, la LED s'allume et le buzzer joue un son (BEEP !). On publie ensuite le pouls sur le topic `homeTrainerCastres/Group2-A/Coeur` pour que Node-Red affiche la valeur sur la jauge et le graphique. Node-Red stocke également la valeur reçue pour calculer la moyenne du BPM.
