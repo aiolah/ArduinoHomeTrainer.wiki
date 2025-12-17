@@ -53,3 +53,5 @@ Voici la liste des composants nécessaire au projet :
 
 <img width="606" height="822" alt="Capture d'écran 2025-12-16 223401" src="https://github.com/user-attachments/assets/2a667744-c473-40f8-b6be-4d5f11464c07" />
 
+="https://github.com/user-attachments/assets/2a667744-c473-40f8-b6be-4d5f11464c07" />
+
