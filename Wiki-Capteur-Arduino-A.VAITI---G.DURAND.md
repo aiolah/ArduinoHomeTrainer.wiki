@@ -72,6 +72,7 @@ Voici la liste des composants nécessaire au projet :
 
 ## Explications du code
 
+### S'inscrire aux topics
 ```c#
 mqtt_client.subscribe(mqtt_topic5);
 mqtt_client.subscribe(mqtt_topic6);
@@ -81,6 +82,7 @@ mqtt_client.subscribe(mqtt_topic8);
 
 Ce code situé dans la fonction `connectToMQTTBroker()` permet au client MQTT de s'inscire sur les topics 5, 6, 7 et 8, soit les 4 topics mentionnés plus haut dans ce wiki.
 
+### Détecter le pouls
 ```c#
 // Heartbeat detection
 if(measureStarted)
@@ -116,3 +118,25 @@ if(measureStarted)
 ```
 
 Ce code situé dans la fonction `loop()` permet de récupérer le pouls détecté par le capteur. Si le pouls se situe dans l'intervalle ]30;50[, la LED s'allume et le buzzer joue un son (BEEP !). On publie ensuite le pouls sur le topic `homeTrainerCastres/Group2-A/Coeur` pour que Node-Red affiche la valeur sur la jauge et le graphique. Node-Red stocke également la valeur reçue pour calculer la moyenne du BPM.
+
+### Musique de fin
+
+```c#
+// Quand on reçoit la moyenne : on joue une musique
+if(averageBPMreceived)
+{
+  if(averageBPM > 100)
+  {
+    Serial.println("MUSIQUE IMPERIAL MARCH");
+    playImperialMarch();
+  }
+  else
+  {
+    Serial.println("MUSIQUE THEME FORCE");
+    playForceTheme();
+  }
+   averageBPMreceived = false;
+}
+```
+
+Une fois que le MQTT client a reçu la moyenne BPM, le buzzer joue une musique spécifique. Si la moyenne est supérieure à 100, le buzzer joue la Marche Impériale. Sinon, le buzzer joue le Thème de la Force.
