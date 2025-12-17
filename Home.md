@@ -20,7 +20,7 @@ Le système intègre également un bouton physique pour lancer ou arrêter la pr
 * Des connaissances de base en IoT (objets connectés) sont recommandées.
 
 - [Installer Node-Red](https://nodered.org/docs/getting-started/local)
-- [Installer la librairie PubSubClient dans PlatformIO](https://registry.platformio.org/libraries/knolleary/PubSubClient/installation)
+- Librairie à inclure : PubSubClient
 
 ## Les composants nécessaires
 Voici la liste des composants nécessaire au projet : 
