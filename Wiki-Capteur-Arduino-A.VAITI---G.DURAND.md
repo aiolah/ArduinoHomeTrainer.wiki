@@ -73,6 +73,15 @@ Voici la liste des composants nécessaire au projet :
 ## Explications du code
 
 ```c#
+mqtt_client.subscribe(mqtt_topic5);
+mqtt_client.subscribe(mqtt_topic6);
+mqtt_client.subscribe(mqtt_topic7);
+mqtt_client.subscribe(mqtt_topic8);
+```
+
+Ce code situé dans la fonction `connectToMQTTBroker()` permet au client MQTT de s'inscire sur les topics 5, 6, 7 et 8, soit les 4 topics mentionnés plus haut dans ce wiki.
+
+```c#
 // Heartbeat detection
 if(measureStarted)
 {
