@@ -7,16 +7,16 @@ Le système intègre également un bouton physique pour lancer ou arrêter la pr
 <br>
 
 ## Diagramme du projet
-### Topic Bouton
+### Topic homeTrainerCastres/Group2-A/Bouton
 <img width="1228" height="220" alt="bouton" src="https://github.com/user-attachments/assets/63add383-ac7f-441d-a459-718294e59180" />
 
-### Topic Cœur
+### Topic homeTrainerCastres/Group2-A/Cœur
 <img width="1163" height="505" alt="Coeur" src="https://github.com/user-attachments/assets/210ece80-05c9-4b1c-af22-2a3ff08bd5f6" />
 
-### Topic AverageBPM
+### Topic homeTrainerCastres/Group2-A/AverageBPM
 <img width="998" height="249" alt="AverageBPM" src="https://github.com/user-attachments/assets/7dde2254-c36d-4670-a53b-9e186e03eb2b" />
 
-### Topic StopMeasure
+### Topic homeTrainerCastres/Group2-A/StopMeasure
 <img width="1355" height="398" alt="StopMeasure" src="https://github.com/user-attachments/assets/19cc72c8-291c-4724-91c1-4c464e1c45d0" />
 
 ## Prérequis
