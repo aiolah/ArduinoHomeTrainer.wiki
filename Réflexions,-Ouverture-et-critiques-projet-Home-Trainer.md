@@ -1,6 +1,6 @@
 # Comment votre montage peut-il s'intégrer dans le projet plus global de Home Trainer ? Dans quelle mesure devra-t-il être adapté ?
-Notre montage s'intègre dans le projet global de Home Trainer pour de la rééducation des cyclistes qui ont subit un accident à vélo. il faudra adapter le notre montage pour : 
-* La fixation du capteur de pouls car la mesure n'est pas assez précise si le capteur n'est pas bien fixé sur le doigts du patient, il faut donc trouver un moyen de bien fixer le capteur de pouls au doigt du patient lors de la mesure. 
+Notre montage s'intègre dans le projet global de Home Trainer pour de la rééducation des cyclistes qui ont subit un accident à vélo. Il faudra adapter notre montage pour : 
+* La fixation du capteur de pouls car la mesure n'est pas assez précise si le capteur n'est pas bien fixé sur le doigt du patient, il faut donc trouver un moyen de bien fixer le capteur de pouls au doigt du patient lors de la mesure. 
 * Trouver un moyenne d'ajouter de la résistance sur le Home Trainer pour que l'effort du patient soit plus intense
 
 # Ouverture : réflexion sur les futures améliorations possibles et les défis à relever.
