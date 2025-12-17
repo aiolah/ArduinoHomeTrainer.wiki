@@ -20,7 +20,7 @@ Le système intègre également un bouton physique pour lancer ou arrêter la pr
 * Des connaissances de base en IoT (objets connectés) sont recommandées.
 
 - [Installer Node-Red](https://nodered.org/docs/getting-started/local)
-- Librairie à inclure : PubSubClient
+- Librairie à inclure dans PlatformIO : PubSubClient
 
 ## Les composants nécessaires
 Voici la liste des composants nécessaire au projet : 
@@ -28,7 +28,7 @@ Voici la liste des composants nécessaire au projet :
 |----------|-------------------|---------------------|
 | Carte microcontrôleur | [Arduino UNO R4 Mini WiFi](https://docs.arduino.cc/resources/datasheets/ABX00087-datasheet.pdf) | Cerveau du système : acquisition du rythme cardiaque, gestion du bouton, des LEDs, du haut-parleur et communication WiFi/MQTT |
 | Capteur de pulsations | [KY-039 HS](https://joy-it.net/files/files/Produkte/SEN-KY039HS/SEN-KY039HS-Manual-21-05-19.pdf) | Mesure du rythme cardiaque par détection optique (capteur infrarouge) |
-| Bouton poussoir | [fonctionnement du bouton](https://arduino.blaisepascal.fr/le-bouton-poussoir/) | Démarrage et arrêt de la prise de mesure du pouls |
+| Bouton poussoir | [fonctionnement du bouton](https://arduino.blaisepascal.fr/le-bouton-poussoir/) | Démarrage de la prise de mesure du pouls |
 | LEDs | [LED + résistance (≈380 Ω)](https://arduino.blaisepascal.fr/cabler-une-led/)| Indication visuelle lors de la détection d’un battement cardiaque |
 | Haut-parleur / Buzzer | [GT520](https://www.gotronic.fr/pj2-38027-gt0520-3116.pdf) | Restitution sonore : battements cardiaques et lecture de mélodies |
 | Broker MQTT | Broadcast (via Internet) | Transmission des données de rythme cardiaque vers Node-RED |
