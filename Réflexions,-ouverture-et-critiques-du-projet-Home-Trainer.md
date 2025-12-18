@@ -6,7 +6,7 @@ Il serait également opportun de trouver un moyen d'augmenter la résistance du 
 
 # Ouverture : réflexion sur les futures améliorations possibles et les défis à relever
 
-Une amélioration pourrait être d'utiliser des WebSockets pour afficher les données en temps réel sur un site web. Le site serait davantage personnalisable comparé au dashboard Node-Red car nous aurions développé notre propre interface.
+Une amélioration pourrait être d'utiliser des WebSockets pour afficher les données en temps réel sur un site web. Le site serait davantage personnalisable comparé au dashboard Node-RED car nous aurions développé notre propre interface.
 De même, il aurait été intéressant de rechercher des interfaces alernatives à celles proposées par Node-RED. Nous aurions ainsi pu améliorer l’ergonomie et la flexibilité du système.
 
 L'utilisation d'autres capteurs comme la carte RFID aurait permis davantage de fonctionnalités. Il aurait été intéressant de pouvoir créer des profils pour chaque utilisateur. Les bornes de l'intervalle de la moyenne BPM auraient pu être choisies en fonction du sexe, de l'âge et la forme générale de la personne (plutôt sportive ou non). La personne aurait également pu choisir au préalable ses deux musiques préférées, une en cas de succès et une autre en cas "d'échec". Une session HomeTrainer aurait ainsi pu être davantage personnalisable.
