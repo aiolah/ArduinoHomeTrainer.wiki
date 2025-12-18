@@ -13,6 +13,6 @@ L'utilisation d'autres capteurs comme la carte RFID aurait permis davantage de f
 
 # Critique : qu'est-ce qui aurait pu être fait autrement, quelles sont les limites du système, etc ?
 
-Nous avons rencontré quelques difficulté avec le capteur de pouls. Il ne relevait pas toujours des mesures cohérentes. Souvent, il renvoyait des valeurs BPM comme 200, 250 voire 500. Il semblait que les mesures se stabilisaient au bout d'une mesure d'au moins 1 minute.
+Nous avons rencontré quelques difficultés avec le capteur de pouls. Il ne relevait pas toujours des mesures cohérentes. Souvent, il renvoyait des valeurs BPM comme 200, 250 voire 500. Il semblait que les mesures se stabilisaient au bout d'une mesure d'au moins 1 minute.
 
 Nous aurions pu lancer un chronomètre depuis Arduino directement au lieu d'utiliser le composant inject de Node-RED. De cette façon, c'est le MQTT client qui aurait publié le temps qui passe sur un topic spécifique. Node-RED se serait inscrit à ce topic pour mettre à jour la barre de progression. La gestion du temps qui passe en aurait été simplifiée.
