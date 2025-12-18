@@ -64,7 +64,7 @@ Voici la liste des composants nécessaire au projet :
 
 ## Schéma électrique
 
-![Circuit Arduino_final](https://github.com/user-attachments/assets/1842a190-949e-4a91-860a-ba88f414db1d)
+![Circuit Arduino_final_final](https://github.com/user-attachments/assets/e1ccb791-e200-4dda-89fb-e934761161d1)
 
 ## Flow Node-Red
 
