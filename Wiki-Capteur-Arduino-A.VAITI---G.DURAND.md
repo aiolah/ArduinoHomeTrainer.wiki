@@ -72,8 +72,6 @@ Voici la liste des composants nécessaire au projet :
 <img width="1116" height="812" alt="Interface_Node-Red" src="https://github.com/user-attachments/assets/32b85df3-0a53-4687-a3e2-49ad53fda1aa" /><br><br>
 <img width="960" height="540" alt="Dashboard_NodeRed (1)" src="https://github.com/user-attachments/assets/121fa7d5-479c-4f6a-8b72-df1326f1efd9" />
 
-<br>
-
 Les différents composants Node-RED permettent de :
 
 - Définir une durée pour la prise de pouls en secondes via un formulaire
