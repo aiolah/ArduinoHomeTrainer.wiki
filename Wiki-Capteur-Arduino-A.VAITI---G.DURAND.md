@@ -69,8 +69,8 @@ Voici la liste des composants nécessaire au projet :
 
 ## Flow Node-RED
 
-<img width="1116" height="812" alt="Interface_Node-Red" src="https://github.com/user-attachments/assets/32b85df3-0a53-4687-a3e2-49ad53fda1aa" /><br>
-<img width="1150" height="647" alt="Dashboard_NodeRed (3)" src="https://github.com/user-attachments/assets/219d24cc-b1c6-4e8e-883f-340c081d8636" />
+<img width="1116" height="812" alt="Interface_Node-Red" src="https://github.com/user-attachments/assets/32b85df3-0a53-4687-a3e2-49ad53fda1aa" /><br><br>
+<img width="960" height="540" alt="Dashboard_NodeRed (1)" src="https://github.com/user-attachments/assets/121fa7d5-479c-4f6a-8b72-df1326f1efd9" />
 
 <br>
 
