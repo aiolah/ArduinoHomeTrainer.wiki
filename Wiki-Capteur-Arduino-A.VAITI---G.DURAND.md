@@ -29,7 +29,7 @@ Le système se lance en musique avec le son d'une ouverture de coffre dans les j
 * Vous devez avoir Node-RED installé sur un serveur ou un Raspberry Pi afin de traiter, visualiser et afficher les données de fréquence cardiaque sur un tableau de bord.
 * Des connaissances de base en IoT (objets connectés) sont recommandées.
 
-- [Installer Node-Red](https://nodered.org/docs/getting-started/local)
+- [Installer Node-RED](https://nodered.org/docs/getting-started/local)
 - Librairie à inclure dans PlatformIO : PubSubClient
 
 ## Les composants nécessaires
@@ -67,9 +67,24 @@ Voici la liste des composants nécessaire au projet :
 
 ![Circuit Arduino_final_final](https://github.com/user-attachments/assets/e1ccb791-e200-4dda-89fb-e934761161d1)
 
-## Flow Node-Red
+## Flow Node-RED
 
-<img width="1116" height="812" alt="Interface_Node-Red" src="https://github.com/user-attachments/assets/32b85df3-0a53-4687-a3e2-49ad53fda1aa" />
+<img width="1116" height="812" alt="Interface_Node-Red" src="https://github.com/user-attachments/assets/32b85df3-0a53-4687-a3e2-49ad53fda1aa" /><br>
+<img width="1150" height="647" alt="Dashboard_NodeRed (3)" src="https://github.com/user-attachments/assets/219d24cc-b1c6-4e8e-883f-340c081d8636" />
+
+<br>
+
+Les différents composants Node-RED permettent de :
+
+- Définir une durée pour la prise de pouls en secondes via un formulaire
+- Annoncer par une voix robot la durée sélectionnée et prévenir que la mesure peut être lancée
+- Afficher une notification au commencement de la mesure
+- Mettre à jour le temps écoulé tout au long de la mesure
+- Mettre à jour la barre de progression en fonction de la durée choisie et du temps passé
+- Afficher le dernier pouls relevé sur une jauge
+- Tracer un graphique de l'évolution du pouls en fonction du temps
+- Mettre à jour la moyenne BPM calculée pendant la mesure
+- Afficher une notification à la fin de la mesure
 
 ## Explications du code
 
@@ -118,7 +133,7 @@ if(measureStarted)
 }
 ```
 
-Ce code situé dans la fonction `loop()` permet de récupérer le pouls détecté par le capteur. Si le pouls se situe dans l'intervalle ]30;50[, la LED s'allume et le buzzer joue un son (BEEP !). On publie ensuite le pouls sur le topic `homeTrainerCastres/Group2-A/Coeur` pour que Node-Red affiche la valeur sur la jauge et le graphique. Node-Red stocke également la valeur reçue pour calculer la moyenne du BPM.
+Ce code situé dans la fonction `loop()` permet de récupérer le pouls détecté par le capteur. Si le pouls se situe dans l'intervalle ]30;50[, la LED s'allume et le buzzer joue un son (BEEP !). On publie ensuite le pouls sur le topic `homeTrainerCastres/Group2-A/Coeur` pour que Node-RED affiche la valeur sur la jauge et le graphique. Node-RED stocke également la valeur reçue pour calculer la moyenne du BPM.
 
 ### Musique de fin
 
